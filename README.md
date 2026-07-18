@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ashikur Rahaman Khan Antik 👋
 
-<!--
-**ashikur-rahaman-khan/ashikur-rahaman-khan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer  
+🚀 Building modern web applications  
+🌱 Currently learning advanced backend & cloud technologies  
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+
+## About Me
+
+I am a passionate Full-Stack Developer who loves building clean,
+scalable and user-friendly applications.
+
+## Currently Working On
+
+- Full-Stack web applications
+- Improving backend skills
+- Learning new technologies
+
+## Connect With Me
+
+- LinkedIn:  [Ashikur Rahaman Khan Antik](https://www.linkedin.com/in/ashik-khan-bd/)
+- Portfolio: Coming soon
